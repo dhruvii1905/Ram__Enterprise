@@ -1,0 +1,48 @@
+{% load static %}   <!-- 👈 add this at the very top of the file -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ram Enterprise - Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-700 text-white p-5 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-extrabold tracking-wide">🌐 Ram Enterprise</h1>
+      <a href="/contact/" class="bg-black text-blue-700 px-4 py-2 rounded-lg hover:bg-gray-100 transition font-semibold">
+        Contact Us
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-r from-blue-600 to-blue-400 text-white text-center py-24">
+    <h2 class="text-5xl font-extrabold mb-4">Welcome to Ram Enterprise</h2>
+    <p class="text-lg max-w-2xl mx-auto">Your trusted partner in delivering high-quality business solutions for a brighter tomorrow.</p>
+    <a href="/contact/" 
+       class="mt-8 inline-block bg-white text-blue-700 px-6 py-3 rounded-lg shadow-lg hover:bg-gray-100 transition font-semibold">
+      Get in Touch
+    </a>
+  </section>
+
+  <!-- Gallery -->
+  <section class="py-16 container mx-auto text-center">
+    <h3 class="text-3xl font-bold mb-6 text-blue-700">Gallery</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <img src="{% static 'images/Corporate.jpg' %}" alt="Corporate" class="rounded-lg shadow-lg object-cover w-full h-40">
+      <img src="{% static 'images/ecommerce.png' %}" alt="Ecommerce" class="rounded-lg shadow-lg object-cover w-full h-40">
+      <img src="{% static 'images/education-1.png' %}" alt="Education" class="rounded-lg shadow-lg object-cover w-full h-40">
+      <img src="{% static 'images/manufacturing.png' %}" alt="Manufacturing" class="rounded-lg shadow-lg object-cover w-full h-40">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-700 text-white text-center py-6 mt-12">
+    &copy; 2025 Ram Enterprise. All rights reserved.
+  </footer>
+</body>
+</html>
